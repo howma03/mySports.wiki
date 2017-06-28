@@ -10,6 +10,7 @@ The are two goals to this project.
 == Setting up development environment ==
 
 Install IntelliJ
+
 Install latest Tomcat
 
 === Getting source ===
