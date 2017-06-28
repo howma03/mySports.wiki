@@ -1,0 +1,39 @@
+== Introduction ==
+
+MySports is a social network of sports people and teams.
+
+The are two goals to this project.
+
+# Provide a usable application.
+# Be a proof of concept for different technologies to achieve that solution.
+
+== Setting up development environment ==
+
+Install IntelliJ
+Install latest Tomcat
+
+=== Getting source ===
+
+Active developers are currently using IntelliJ. However as the whole build process is Gradle based it should be possible to build under your IDE of choice.
+
+Choose a fodler location to store your project and clone the github repo 
+
+ git clone https://github.com/howma03/mySports.git
+
+In IntelliJ
+
+ File->New->ProjectFromExistingSources
+
+Navigate to gradle.build file 
+
+=== Configuring Server ===
+
+In IntelliJ
+
+ Run->EditConfigurations->AltI->TomcatServer->local
+
+==== Server Tab ====
+Enter server name mysports
+
+==== Deployment Tab ====
+Add the exploded war as a build artifact
